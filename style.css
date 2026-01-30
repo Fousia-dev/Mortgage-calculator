@@ -1,0 +1,117 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #eaf4fb;
+    margin: 0;
+}
+
+.container {
+    width: 80%;
+    margin: 60px auto;
+    display: flex;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+/* LEFT CARD */
+.left {
+    width: 55%;
+    background: white;
+    padding: 30px;
+}
+
+.title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title a {
+    font-size: 14px;
+    color: gray;
+    text-decoration: none;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.amount-box {
+    display: flex;
+    margin-top: 5px;
+}
+
+.amount-box span {
+    padding: 10px;
+    background: #f1f1f1;
+    border: 1px solid #ccc;
+    border-right: none;
+}
+
+.amount-box input {
+    flex: 1;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.row {
+    display: flex;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.radio {
+    border: 1px solid #ccc;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 10px;
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+button {
+    width: 100%;
+    margin-top: 20px;
+    padding: 15px;
+    border: none;
+    border-radius: 30px;
+    background: #cddc39;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* RIGHT CARD */
+.right {
+    width: 45%;
+    background: #0f2a3f;
+    color: white;
+    padding: 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.right img {
+    width: 80px;
+    margin: 0 auto 20px;
+}
+
+.right h3 {
+    margin-bottom: 10px;
+}
+
+.right p {
+    font-size: 14px;
+    color: #cfd8dc;
+}
